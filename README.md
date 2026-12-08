@@ -73,6 +73,14 @@ npm run dev
 
 ---
 
+## 🔍 Architecture Highlights
+
+- **Zero External Dependencies in Dashboard**: The root showcase portal is zero-bundle vanilla HTML/CSS/JS for instant performance.
+- **Independent Workspace Modules**: Each of the 9 subprojects operates as an isolated Vite application with its own build tooling.
+- **Production Asset Hygiene**: Clean asset directories, standardized SVGs, and responsive viewports across all views.
+
+---
+
 ## 📄 License
 
 This repository is licensed under the MIT License.
